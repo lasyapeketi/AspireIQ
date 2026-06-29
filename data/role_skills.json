@@ -1,0 +1,21 @@
+{
+    "Data Scientist": [
+        "Python",
+        "SQL",
+        "Machine Learning",
+        "Statistics",
+        "Pandas"
+    ],
+    "ML Engineer": [
+        "Python",
+        "Docker",
+        "AWS",
+        "Machine Learning"
+    ],
+    "Data Analyst": [
+        "Excel",
+        "SQL",
+        "Power BI",
+        "Python"
+    ]
+}
